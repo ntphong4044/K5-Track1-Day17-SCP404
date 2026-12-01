@@ -66,12 +66,14 @@ Kết quả Chặng 1 của nhóm — reverse từ Solution về Pain.
 
 ### Nguyễn Tuấn Phong — 2A202603712
 
-1. Câu hỏi nào đã giúp user kể một tình huống cụ thể?
-   _(chưa điền)_
-2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?
-   _(chưa điền)_
-3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?
-   _(chưa điền)_
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
+   Câu "Trong lúc bạn làm lab thì từ lúc mở bài ra cho đến lúc nộp bài thì bạn làm những gì và theo thứ tự nào?" — câu này neo vào quy trình thực tế nên người được phỏng vấn kể được đầy đủ các bước: đọc README → làm checkpoint → kiểm tra → nộp LMS. Câu "Trước khi nộp bài thì bạn có check lại bài không?" cũng mở ra được workaround đáng chú ý (nhờ AI kiểm tra).
+
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+   Cuộc phỏng vấn quá ngắn — chỉ hỏi được khoảng 3/7 câu trong Conversation Guide và kết thúc sớm ngay khi người được phỏng vấn vừa nhắc đến workaround (nhờ AI). Lẽ ra cần đào sâu: "AI giúp bạn kiểm tra như thế nào? Có lần nào AI bỏ sót không? Có bao giờ bạn vẫn bị trừ điểm dù đã nhờ AI kiểm tra?" Ngoài ra chưa hỏi được về hậu quả (bị trừ điểm) và trải nghiệm chờ phản hồi — hai mảnh quan trọng để xác nhận pain.
+
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
+   _(nhóm điền sau khi tổng hợp cả 3 cuộc phỏng vấn)_
 
 ### Nguyễn Đức Hải — 2A202603943
 
@@ -95,4 +97,4 @@ Kết quả Chặng 1 của nhóm — reverse từ Solution về Pain.
 
 | Người dùng AI | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|
-| Nguyễn Tuấn Phong | Claude Code tạo cấu trúc repo, soạn nháp Problem Hypothesis Brief và Conversation Guide dựa trên Case 1 | AI soạn bản nháp Conversation Guide — nhóm chưa kiểm tra xem câu hỏi có tự nhiên khi nói hay không, và chưa thử hỏi thật để biết câu nào hiệu quả | _(nhóm điền sau khi phỏng vấn và sửa guide)_ |
+| Nguyễn Tuấn Phong | Claude Code tạo cấu trúc repo, soạn nháp Hypothesis Brief, Conversation Guide, điền Interview Record và Reflection từ transcript | Guide do AI soạn thiếu probe đào sâu; AI điền record đúng nội dung nhưng không tự đánh giá được chất lượng phỏng vấn | Sau phỏng vấn, nhóm bổ sung probe vào guide; tự đọc lại transcript để nhận ra điểm cần cải thiện |
