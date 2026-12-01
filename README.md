@@ -2,8 +2,6 @@
 
 Lab ngày 17 — Problem Interview. Danh sách thành viên: [TEAM.md](TEAM.md).
 
-> Các mục đánh dấu _(chưa điền)_ cần các thành viên bổ sung bằng dữ liệu thật sau khi hoàn thành lượt phỏng vấn ở Chặng 3.
-
 ---
 
 ## 1. Case đã chọn
@@ -179,7 +177,7 @@ Kết quả **Chặng 2** — chuyển Evidence Map thành khung phỏng vấn t
 
 ## 4. Insight Summary
 
-> _(Nhóm hoàn thiện đầy đủ sau khi cả 3 thành viên hoàn tất phỏng vấn ở Chặng 3)_
+Kết quả **Chặng 4** — tổng hợp bằng chứng thực tế từ 3 cuộc phỏng vấn độc lập và đối chiếu lại với giả thuyết ban đầu của nhóm.
 
 ### 4.1. Bảng gom bằng chứng từ 3 cuộc phỏng vấn
 
@@ -189,13 +187,27 @@ Kết quả **Chặng 2** — chuyển Evidence Map thành khung phỏng vấn t
 | **Nguyễn Đức Hải** (`2A202603943`) | *"Trước khi nộp bài thì mình cũng sẽ hỏi các bạn cùng track với mình xem cái hướng đi, hướng làm của mình đang đúng chưa và cũng nhờ AI review lại câu từ để cho nó chỉn chu hơn ạ."* ([2A202603943-transcript.md](interview/2A202603943-transcript.md)) | Học viên không chỉ lo sót chi tiết mà còn không chắc chắn ở mức hướng đi tổng thể (hỏi bạn cùng track để xác nhận). Workaround AI hiện tại mới dừng ở mức trau chuốt câu từ, chưa rõ có đối chiếu từng tiêu chí rubric/checkpoint hay không. Cuộc phỏng vấn quá ngắn nên chưa khai thác được hậu quả và trải nghiệm chờ chấm. | **Ủng hộ một phần** (xác nhận sự không chắc chắn trước khi nộp và có workaround kép; chưa rõ phần hậu quả mất điểm & chờ chấm do phỏng vấn kết thúc sớm) |
 | **Nguyễn Tuấn Anh** (`2A202604089`) | *"Khi mà mình làm xong thì mình sẽ sử dụng ChatGPT để kiểm tra lại và cũng đồng thời hỏi bạn bè xem kết quả mình làm là có đúng, có khớp với bạn bè hay không..."* — phát hiện lỗi *"thiếu nhân chia, thiếu số, thiếu dữ kiện"*; đồng thời tự nhận *"khi mà làm bài xong thì mình rất là lười kiểm tra lại bài"* và *"khi mà bài mình đúng rồi thì cô cũng không có gì feedback"*. ([2A202604089-transcript.md](interview/2A202604089-transcript.md)) | Người học thực sự dễ sót dữ kiện/lỗi cơ học và rất ngại tự dò lại thủ công sau khi làm bài căng thẳng. Tuy nhiên với bài tập tính toán có đáp số rõ ràng, workaround kết hợp (ChatGPT + hỏi bạn bè) đã giúp sửa đúng ngay trước lúc nộp nên không phát sinh nỗi đau nhận feedback muộn. | **Vừa ủng hộ một phần, vừa thách thức giả thuyết A** (xác nhận hành vi sót lỗi & dùng workaround, nhưng nghiêng về tâm lý ngại rà bài của Giả thuyết B và cho thấy bài định lượng ít gặp pain chờ rubric) |
 
-### 4.2. Tổng hợp Insight & Đối chiếu giả thuyết
+### 4.2. Đối chiếu nhanh & Tổng hợp Insight của nhóm
 
-- **Insight 1:** _(tổng hợp sau khi đủ 3 bản phỏng vấn — kèm bằng chứng nguyên văn)_
-- **Insight 2:** _(chưa điền)_
-- **Insight 3:** _(chưa điền)_
-- **Giả thuyết của nhóm:** _(được ủng hộ / bị bác bỏ / chưa đủ bằng chứng — kèm lý do một dòng sau khi gộp đủ 3 người)_
-- **Ẩn số còn lại:** Liệu cách xoay xở hiện tại (copy bài sang công cụ AI bên ngoài kiểm tra) đã đủ tốt cho học viên chưa hay vẫn bỏ sót tiêu chí riêng của giảng viên, và hậu quả thực tế khi bị trừ điểm sau thời gian chờ chấm lớn đến mức nào? _(cập nhật thêm sau khi đủ 3 lượt phỏng vấn)_
+**Bốn câu đối chiếu nhanh giữa 3 cuộc phỏng vấn:**
+1. **Hành vi / cách xoay xở tạm (workaround) lặp lại ở ≥ 2 người:** Cả **3/3 người được hỏi** (vừa nộp bài vào ngày hôm trước) đều không tự dò bài thủ công một mình rồi nộp ngay mà chủ động dùng **công cụ AI bên ngoài** để kiểm tra/rà lại câu từ hoặc kết quả trước lúc nộp; đồng thời **2/3 người** (H01, P02) kết hợp **hỏi và đối chiếu chéo với bạn bè cùng lớp/cùng track** trước khi chốt nộp.
+2. **Giả thuyết được ủng hộ vs bị thách thức / chưa ai nhắc tới:**
+   - *Có tín hiệu ủng hộ:* Vế đầu của **Pain Hypothesis A** (bài có nhiều yêu cầu/checkpoint khiến người học khó tự đọc lại và kiểm soát hết — P01, H01) và một phần **Pain Hypothesis B** (thời gian làm bài ngắn gây tâm lý ngại/lười tự kiểm tra lại thủ công sau khi làm xong — P02).
+   - *Chưa có bằng chứng / bị thách thức:* Vế sau của **Pain Hypothesis A** (bị trừ điểm oan và nhận phản hồi muộn khi kiến thức đã nguội) chưa được xác nhận ở P01, H01 (do phỏng vấn dừng sớm) và không xảy ra ở bài tập tính toán của P02 (do đã sửa đúng lỗi trước lúc nộp nên giảng viên không cần nhận xét thêm).
+3. **Điều bất ngờ ngoài giả thuyết ban đầu:** (1) Người học đã tự hình thành thói quen kết hợp kép **"AI bên ngoài + hỏi bạn bè"** làm lưới an toàn trước khi nộp chứ không nộp "mù" hoàn toàn; (2) Nỗi lo trước lúc nộp không chỉ là "sót ý lẻ" mà còn là **"không chắc hướng đi/hướng làm tổng thể đã đúng chưa"** (nên mới phải hỏi bạn cùng track vì AI ngoài chỉ đang giúp chuốt câu từ — H01).
+4. **Điều vẫn chỉ là giả định, cần kiểm tra tiếp ở Ngày 19:** Liệu bộ đôi workaround hiện tại (ChatGPT/Claude + hỏi bạn cùng khóa) có vẫn bỏ lọt các tiêu chí chấm chuyên biệt trong rubric của giảng viên/TA khiến học viên mất điểm thật hay không, và nỗi đau chờ chấm muộn thực tế nghiêm trọng đến mức nào.
+
+**Tổng hợp 3 Insight cốt lõi:**
+
+- **Insight 1:** Khi làm các bài tập có nhiều checkpoint hoặc chịu áp lực thời gian ngắn, người học khó (hoặc rất ngại) tự đọc dò thủ công từ đầu đến cuối nên đều tìm đến công cụ AI bên ngoài như một bước đệm rà soát trước lúc nộp — thể hiện qua chia sẻ nguyên văn: *"Những bài lab thường sẽ có rất nhiều checkpoint và nhiều yêu cầu. Mình không thể nào mà tự đọc lại và kiểm soát lại được hết. Thế nên là mình đã nhờ AI để kiểm tra lại xem là mình đã làm đúng theo yêu cầu của bài lab chưa"* (P01) và *"khi mà làm bài xong thì mình rất là lười kiểm tra lại bài cũng như là kết quả của mình làm"* (P02).
+- **Insight 2:** Việc nhờ AI chung chung bên ngoài hiện chưa đủ tạo sự yên tâm trọn vẹn về mặt định hướng và độ chính xác, buộc người học phải kiểm chứng chéo thêm với bạn bè cùng lớp/cùng track trước khi chốt bài — thể hiện qua hành vi nguyên văn: *"Trước khi nộp bài thì mình cũng sẽ hỏi các bạn cùng track với mình xem cái hướng đi, hướng làm của mình đang đúng chưa và cũng nhờ AI review lại câu từ để cho nó chỉn chu hơn ạ"* (H01) và *"sử dụng ChatGPT để kiểm tra lại và cũng đồng thời hỏi bạn bè xem kết quả mình làm là có đúng, có khớp với bạn bè hay không, xong mình sẽ kết luận cuối cùng"* (P02).
+- **Insight 3:** Độ gay gắt của vấn đề phụ thuộc rõ rệt vào dạng bài tập: với bài tính toán có đáp số đúng/sai cố định, workaround hiện tại (ChatGPT + dò đáp số bạn bè) đã giúp bắt sạch lỗi cơ học ngay trước khi nộp nên không phát sinh nỗi đau nhận phản hồi muộn — bằng chứng nguyên văn là người học đã tự phát hiện lỗi *"thiếu nhân chia, thiếu số, thiếu dữ kiện gây ra kết quả sai"* và sau khi nộp *"khi mà bài mình đúng rồi thì cô cũng không có gì feedback"* (P02).
+
+- **Giả thuyết của nhóm:** **Chưa đủ bằng chứng** — Dù cả 3 cuộc phỏng vấn xác nhận người học khó/ngại tự rà soát bài một mình và phải dùng workaround trước khi nộp, nhóm chưa thu được bằng chứng về hậu quả mất điểm thực tế hay nỗi đau chờ chấm muộn (do 2 cuộc phỏng vấn bài lab kết thúc sớm ngay sau câu workaround và câu hỏi về công cụ còn bị dẫn dắt).
+- **Ẩn số còn lại (cần kiểm chứng tiếp ở Ngày 19):**
+  1. Với các bài lab/dự án mở chấm theo rubric định tính (không có đáp số cố định để so với bạn bè như môn tính toán), đã có trường hợp nào người học **dù đã nhờ AI ngoài + hỏi bạn mà vẫn bị TA trừ điểm vì lệch rubric** chưa?
+  2. Điểm vướng thực sự cần giải quyết nằm ở khoảnh khắc **bấm nút "Nộp bài"** (rà sót tiêu chí cuối) hay ngay từ lúc **mới mở đề / đang làm giữa chừng** (xác nhận đi đúng hướng làm)?
+  3. Độ trễ trả điểm thực tế của TA ảnh hưởng thế nào tới hành vi xem lại và sửa bài của học viên?
 
 ---
 
